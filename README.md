@@ -11,7 +11,7 @@ Ansible role to install and configure etcd distributed key-value store.
 
 ## Sponsor
 
-Building and improving this Ansible role have been sponsored by my current and previous employers like **[Cloudpunks GmbH](https://cloudpunks.de)** and **[Proact Deutschland GmbH](https://www.proact.eu)**.
+Building and improving this Ansible role has been sponsored by my current and previous employers like **[Cloudpunks GmbH](https://cloudpunks.de)** and **[Proact Deutschland GmbH](https://www.proact.eu)**.
 
 ## Table of content
 
